@@ -14,6 +14,6 @@ section .text
       push eax
       push ebx
       mov ecx, esp
-      xor edx, edx
+      cdq
       mov al, 0xb
       int 0x80
