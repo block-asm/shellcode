@@ -1,3 +1,7 @@
+; nasm -f elf binsh.asm
+; ld binsh.o -o binsh
+; sudo chown root binsh
+; sudo chmod +s ./binsh
 section .text
   global _start
     _start:
