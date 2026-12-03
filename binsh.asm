@@ -1,3 +1,4 @@
+; 32bit setreuid(0,0) execve /bin/sh
 ; nasm -f elf binsh.asm
 ; ld binsh.o -o binsh
 ; sudo chown root binsh
